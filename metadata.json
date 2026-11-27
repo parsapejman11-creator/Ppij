@@ -1,0 +1,6 @@
+{
+  "name": "کیبورد پرنیان",
+  "description": "کیبورد هوشمند فارسی و انگلیسی با تصحیح خودکار، نیم‌فاصله هوشمند، پیشنهاد واژه و ۸ تم گرافیکی متنوع",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
